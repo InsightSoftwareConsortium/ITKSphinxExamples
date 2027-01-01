@@ -1,1 +1,2 @@
 add_example(ConvertNumPyArrayToitkImage)
+add_example(TranslateAPointSetWithNumPy)
