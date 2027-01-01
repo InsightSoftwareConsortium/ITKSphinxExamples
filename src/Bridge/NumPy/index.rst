@@ -5,3 +5,4 @@ NumPy
   :maxdepth: 1
 
   ConvertNumPyArrayToitkImage/Documentation.rst
+  TranslateAPointSetWithNumPy/Documentation.rst

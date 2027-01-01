@@ -8,7 +8,10 @@ if(ENABLE_QUICKVIEW)
   add_subdirectory_if_module_enabled(VtkGlue)
 endif()
 
-add_subdirectory_if_module_enabled( NumPy )
+# A pip-installed itk also enables these examples, without the ITKBridgeNumPy module.
+if(ITK_WRAP_PYTHON)
+  add_subdirectory(NumPy)
+endif()
 
 foreach(_module ${Bridge_MODULES})
   add_module_archives(${_module})
